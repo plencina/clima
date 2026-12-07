@@ -1,0 +1,174 @@
+#root {
+    position: relative;
+}
+
+body {
+    padding: 4rem;
+    padding-top: 3rem;
+    overflow: hidden;
+    background: radial-gradient(ellipse at 45%, lightgoldenrodyellow 0%, rgba(255, 182, 193, 0.4));
+}
+
+body::before {
+    content: '';
+    position: fixed;
+    top: 0;
+    left: 3px;
+    height: 93dvh;
+    width: 96.5%;
+    border: 20px solid black;
+}
+
+body::after {
+    content: '';
+    position: fixed;
+    top: 21px;
+    left: 24px;
+    height: 92.1dvh;
+    width: 96.012%;
+    border: 2px solid black;
+}
+
+#root::after {
+    content: '𓃵';
+    position: absolute;
+    top: 0;
+    right: 0;
+    font-size: 40px;
+}
+
+.header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.stars {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+    font-size: 25px;
+    position: relative;
+    bottom: 3rem;
+}
+
+.hheader {
+    position: relative;
+    bottom: 6rem;
+    height: 6rem;
+}
+
+.icon {
+    font-size: 30px;
+}
+
+.sun {
+    position: relative;
+    bottom: .3rem;
+}
+
+.icon_b {
+    position: relative;
+    top: 2rem;
+    font-size: 50px;
+}
+
+#dateFull {
+    font-size: 18px;
+    text-decoration: underline;
+}
+
+#hName {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 19px;
+}
+
+.selector {
+    display: flex;
+    position: fixed;
+    z-index: 99;
+}
+
+.left {
+    top: 10rem;
+    left: 32rem;
+}
+
+.right {
+    top: 10rem;
+    right: 32rem;
+}
+
+.selector button {
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: .3rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    background: black;
+    color: white;
+    border: none;
+    box-shadow: 4px 4px #171717;
+    z-index: 99;
+}
+
+.selector button:hover {
+    cursor: pointer;
+}
+
+.graph {
+    position: relative;
+}
+
+.hours {
+    display: flex;
+    padding: 1rem;
+    gap: 1rem;
+}
+
+.h-box {
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: center;
+    flex: 1;
+    height: 20rem;
+    position: relative;
+    bottom: 4rem;
+}
+
+.h-box p:last-child {
+    padding: .5rem 1rem;
+    background: black;
+    color: white;
+    font-weight: 800;
+    width: 100%;
+    text-align: center;
+}
+
+.h-box p:nth-child(2) {
+    margin-bottom: 0;
+}
+
+.line {
+    background: black;
+    box-shadow: 4px 4px #171717;
+    width: 100%;
+    transition: all .5s ease;
+}
+
+#hWindDirection {
+    position: fixed;
+    top: 1rem;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 25px;
+    font-weight: bold;
+}
